@@ -1,0 +1,14 @@
+{
+  "name": "belle-noor-vercel-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "crypto": "^1.0.1",
+    "firebase-admin": "^12.6.0",
+    "nodemailer": "^6.9.15",
+    "razorpay": "^2.9.3"
+  }
+}
+
+
